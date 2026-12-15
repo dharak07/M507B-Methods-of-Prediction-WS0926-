@@ -7517,7 +7517,7 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p><strong>Student Name</strong> : Pandadiya Dharak Sanjaybhai</p>
-<p><strong>Module</strong> : M507B Methods of Prediction</p>
+<p><strong>Module</strong> : M507B Methods of Prediction (WS0926)</p>
 <p><strong>GH Number</strong> : GH1057786</p>
 <p><strong>Dataset</strong> : Telco-Customer-Churn</p>
 <h1 id="Customer-Churn-Prediction-Using-Deep-Neural-Networks">Customer Churn Prediction Using Deep Neural Networks<a class="anchor-link" href="#Customer-Churn-Prediction-Using-Deep-Neural-Networks">¶</a></h1><p>Github Repository: <a href="https://github.com/dharak07/M507B-Methods-of-Prediction-WS0926-.git">https://github.com/dharak07/M507B-Methods-of-Prediction-WS0926-.git</a></p>
@@ -8633,7 +8633,7 @@ Name: proportion, dtype: float64
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="EDA-interpretation">EDA interpretation<a class="anchor-link" href="#EDA-interpretation">¶</a></h3><p>The proportions of the target classes are balanced. A combination of poor churn acceptance and good churn acceptance is hidden by accuracy alone and, therefore, precision, recall, F1, ROC-AUC and average precision (PR-AUC) are all reported. Recall used to identify churners, precision was used to identify the number of customers who churned. The balance which is preferred is based on the costs of interventions. The 11 blank values TotalCharges values are imputed with the median in the training-set. Plot your real outputs with the outputs. Causal drivers are associations in nature (Xie, 2025).</p>
+<h3 id="EDA-interpretation">EDA interpretation<a class="anchor-link" href="#EDA-interpretation">¶</a></h3><p>The proportions of the target classes are balanced. A combination of poor churn acceptance and good churn acceptance is hidden by accuracy alone and, therefore, precision, recall, F1, ROC-AUC and average precision (PR-AUC) are all reported. Recall used to identify churners, precision was used to identify the number of customers who churned. The balance which is preferred is based on the costs of interventions (Xie, 2025).</p>
 </div>
 </div>
 </div>
@@ -8645,7 +8645,7 @@ Name: proportion, dtype: float64
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="4.-Prepare-features-and-split-the-data">4. Prepare features and split the data<a class="anchor-link" href="#4.-Prepare-features-and-split-the-data">¶</a></h2><p><strong>Features preparation:</strong> To reduce data complexity, prepare features and divide data.</p>
-<p>customerID is not included since it is not a measure of customer-behaviour, rather an identifier. The target will be represented as No = 0, Yes = 1. Stratification is used to maintain the proportions of classes in each partition. The preprocessing is only fitted on the training portion in order to avoid information leaking.</p>
+<p>customerID is not included since it is not a measure of customer-behaviour, rather an identifier. The target will be represented as No = 0, Yes = 1. Stratification is used to maintain the proportions of classes in each partition.</p>
 </div>
 </div>
 </div>
@@ -8702,7 +8702,7 @@ Churn rates: 0.265 0.265 0.266
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="5.-Neural-network-design">5. Neural-network design<a class="anchor-link" href="#5.-Neural-network-design">¶</a></h2><p>Tabular binary classification using an MLP is tested using a feed-forward. There are hidden layers that make use of ReLU; churn probability is estimated by using sigmoid. The baseline is made up of binary cross-entropy and Adam. The group of dropout and L2 is diverse to explore overfitting. The appropriateness of architecture is an empirical matter (Rabbah, Ridouani and Hassouni, 2022).</p>
+<h2 id="5.-Neural-network-design">5. Neural-network design<a class="anchor-link" href="#5.-Neural-network-design">¶</a></h2><p>Tabular binary classification using an MLP is tested using a feed-forward. There are hidden layers that make use of ReLU; churn probability is estimated by using sigmoid. The baseline is made up of binary cross-entropy and Adam. The group of dropout and L2 is diverse to explore overfitting (Rabbah, Ridouani and Hassouni, 2022).</p>
 </div>
 </div>
 </div>
